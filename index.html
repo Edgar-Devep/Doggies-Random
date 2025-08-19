@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./index.css">
+  <link rel="stylesheet" href="./width-540px.css" media="screen and (max-width: 540px)">
+  <link rel="icon" href="./favicon.ico" type="image/png"><!-- agrega un icon a al browser -->
+  <title>Doggies Random</title>
+</head>
+<body>
+
+  <section id = 'header'>
+    <span id="error"></span>
+    <h1>Mascotas Firulais 🐶</h1>
+    <h4>🐕 New API Key for the Dog API</h4>    
+  </section>
+  
+  
+  <section id="content">
+
+    <div id="reload" >
+      <h2>Mascotas Aleatorias</h2>
+      
+      <button onclick= "loadRandomDoggies()">Cargar 🎲</button>
+    </div>
+
+    <section id="doggiesRandom">
+
+      <article class="contenedorfavorite">
+      <img class="imageFavorite" id="img1"  alt="Doggies Random">
+        <button id="saveFavorites1" class="favoritePosition">⭐</button>
+      </article>
+      
+      <article class="contenedorfavorite">
+      <img class="imageFavorite" id="img2" alt="Doggies Random">
+        <button id="saveFavorites2" class="favoritePosition">⭐</button>
+      </article>
+  
+      <article class="contenedorfavorite">
+      <img class="imageFavorite" id="img3" alt="Doggies Random">
+        <button id="saveFavorites3" class="favoritePosition">⭐</button>
+      </article>
+  
+      <article class="contenedorfavorite">
+      <img class="imageFavorite" id="img4" alt="Doggies Random">
+        <button id="saveFavorites4" class="favoritePosition">⭐</button>
+      </article>
+  
+      <article class="contenedorfavorite">      
+      <img class="imageFavorite" id="img5" alt="Doggies Random">
+        <button id="saveFavorites5" class="favoritePosition">⭐</button>
+      </article>    
+    </section>
+  </section>
+
+  <section id="udLoadDog">
+    <div id="containerStyles">
+      <h2>Sube tu Mascota</h2>
+      
+      <form id="udLoadForm">
+        <input id="file" type="file" name="file">
+        <button id="up-load" type="button" onclick="upLoadDogPhoto()">Subir Foto</button>
+      </form>
+    </div>
+  </section>
+  
+  <section id="fooder">
+    <h2>Mascotas Favoritas</h2>
+    <section id="doggiesFavorites">  
+    </section>
+  </section>
+
+  <script src="./api-dog.js"></script>
+</body>
+</html>
